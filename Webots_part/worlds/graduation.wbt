@@ -1,0 +1,2787 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Wall.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/SolarCell.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Plaster.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/TireRubber.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Parquetry.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/CorrugatedMetal.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.1253244407310357 -0.16906447288421658 0.9776047199987503 4.985647741202207
+  position -2.4854602369483203 10.512978590933036 5.1353456975434
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  translation 0 0 -0.01
+  floorSize 11 12
+  floorAppearance Parquetry {
+  }
+  wallAppearance NULL
+}
+Solid {
+  translation 1.241 -0.408923 0.539619
+  rotation 1 -5.36857e-08 2.00358e-07 -0.5236053071795865
+  children [
+    Solid {
+      children [
+        Wall {
+          translation -1.16759e-06 -0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(3)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 1.16761e-06 0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(2)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 0.26 2.65098e-07 -0.01
+          rotation 0 0 -0.9999999999999999 1.5707953071795862
+          size 0.9 0.02 0.02
+        }
+        Shape {
+          appearance SolarCell {
+          }
+          geometry Box {
+            size 0.5 0.86 0.02
+          }
+        }
+        Wall {
+          translation -0.26 -2.65098e-07 -0.01
+          rotation 0 0 1 -1.5707953071795862
+          name "wall(1)"
+          size 0.9 0.02 0.02
+        }
+      ]
+    }
+    Solid {
+      translation -0.52 0 0
+      children [
+        Wall {
+          translation -1.16759e-06 -0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(3)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 1.16761e-06 0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(2)"
+          size 0.5 0.02 0.02
+        }
+        Shape {
+          appearance SolarCell {
+          }
+          geometry Box {
+            size 0.5 0.86 0.02
+          }
+        }
+        Wall {
+          translation -0.26 -2.65098e-07 -0.01
+          rotation 0 0 1 -1.5707953071795862
+          name "wall(1)"
+          size 0.9 0.02 0.02
+        }
+      ]
+      name "solid(1)"
+    }
+    Solid {
+      translation -1.04 0 0
+      children [
+        Wall {
+          translation -1.16759e-06 -0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(3)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 1.16761e-06 0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(2)"
+          size 0.5 0.02 0.02
+        }
+        Shape {
+          appearance SolarCell {
+          }
+          geometry Box {
+            size 0.5 0.86 0.02
+          }
+        }
+        Wall {
+          translation -0.26 -2.65098e-07 -0.01
+          rotation 0 0 1 -1.5707953071795862
+          name "wall(1)"
+          size 0.9 0.02 0.02
+        }
+      ]
+      name "solid(3)"
+    }
+    Solid {
+      translation -1.56 0 0
+      children [
+        Wall {
+          translation -1.16759e-06 -0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(3)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 1.16761e-06 0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(2)"
+          size 0.5 0.02 0.02
+        }
+        Shape {
+          appearance SolarCell {
+          }
+          geometry Box {
+            size 0.5 0.86 0.02
+          }
+        }
+        Wall {
+          translation -0.26 -2.65098e-07 -0.01
+          rotation 0 0 1 -1.5707953071795862
+          name "wall(1)"
+          size 0.9 0.02 0.02
+        }
+      ]
+      name "solid(5)"
+    }
+    Solid {
+      translation -2.08 0 0
+      children [
+        Wall {
+          translation -1.16759e-06 -0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(3)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation -0.420001 -0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(4)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 1.16761e-06 0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(2)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation -0.419999 0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(5)"
+          size 0.5 0.02 0.02
+        }
+        Shape {
+          appearance SolarCell {
+          }
+          geometry Box {
+            size 0.5 0.86 0.02
+          }
+        }
+        Wall {
+          translation -0.26 -2.65098e-07 -0.01
+          rotation 0 0 1 -1.5707953071795862
+          name "wall(1)"
+          size 0.9 0.02 0.02
+        }
+      ]
+      name "solid(8)"
+    }
+    Solid {
+      translation 2.08 0 0
+      children [
+        Wall {
+          translation -1.16759e-06 -0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(3)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 0.509999 -0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(4)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 1.16761e-06 0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(2)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 0.490001 0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(1)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 0.26 2.65098e-07 -0.01
+          rotation 0 0 -0.9999999999999999 1.5707953071795862
+          size 0.9 0.02 0.02
+        }
+        Shape {
+          appearance SolarCell {
+          }
+          geometry Box {
+            size 0.5 0.86 0.02
+          }
+        }
+      ]
+      name "solid(7)"
+    }
+    Solid {
+      translation 0.52 0 0
+      children [
+        Wall {
+          translation -1.16759e-06 -0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(3)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 1.16761e-06 0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(2)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 0.26 2.65098e-07 -0.01
+          rotation 0 0 -0.9999999999999999 1.5707953071795862
+          size 0.9 0.02 0.02
+        }
+        Shape {
+          appearance SolarCell {
+          }
+          geometry Box {
+            size 0.5 0.86 0.02
+          }
+        }
+      ]
+      name "solid(2)"
+    }
+    Solid {
+      translation 1.04 0 0
+      children [
+        Wall {
+          translation -1.16759e-06 -0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(3)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 1.16761e-06 0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(2)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 0.26 2.65098e-07 -0.01
+          rotation 0 0 -0.9999999999999999 1.5707953071795862
+          size 0.9 0.02 0.02
+        }
+        Shape {
+          appearance SolarCell {
+          }
+          geometry Box {
+            size 0.5 0.86 0.02
+          }
+        }
+      ]
+      name "solid(4)"
+    }
+    Solid {
+      translation 1.56 0 0
+      children [
+        Wall {
+          translation -1.16759e-06 -0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(3)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 1.16761e-06 0.44 -0.01
+          rotation 0 0 1 3.14159
+          name "wall(2)"
+          size 0.5 0.02 0.02
+        }
+        Wall {
+          translation 0.26 2.65098e-07 -0.01
+          rotation 0 0 -0.9999999999999999 1.5707953071795862
+          size 0.9 0.02 0.02
+        }
+        Shape {
+          appearance SolarCell {
+          }
+          geometry Box {
+            size 0.5 0.86 0.02
+          }
+        }
+      ]
+      name "solid(6)"
+    }
+  ]
+  name "solar panels"
+  boundingObject Shape {
+    appearance SolarCell {
+    }
+    geometry Box {
+      size 4.7 0.9 0.02
+    }
+  }
+}
+Robot {
+  translation 1.238 -0.397185 0.552861
+  rotation 1 0 0 -0.523595307179586
+  children [
+    Solid {
+      translation -0.099 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.049999 0.420361 0.051343
+          rotation 0.2505639426416605 -0.2505629426418894 0.9351127859368108 1.63783
+          name "ds_22"
+          type "infra-red"
+        }
+        DEF plane_22 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane2.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane2"
+      translationStep 0.001
+    }
+    Solid {
+      translation 0.201 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513419
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_25"
+          type "infra-red"
+        }
+        DEF plane_25 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane5.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane5"
+      translationStep 0.0001
+    }
+    Solid {
+      translation 0.102 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513418
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_24"
+          type "infra-red"
+        }
+        DEF plane_24 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane4.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane4"
+      translationStep 0.001
+    }
+    Solid {
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513421
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_23"
+          type "infra-red"
+        }
+        DEF plane_23 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane3.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane3"
+      translationStep 0.001
+    }
+    Solid {
+      translation -0.199 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513422
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_21"
+          type "infra-red"
+        }
+        DEF plane_21 Shape {
+          appearance Appearance {
+            material Material {
+              shininess 0
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane1.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane1"
+      translationStep 0.001
+    }
+  ]
+  name "dirty_plane(4)"
+  translationStep 0.001
+  controller "my robot controller 2 - 5"
+  supervisor TRUE
+}
+Robot {
+  translation 1.762 -0.395153 0.552385
+  rotation 1 0 0 -0.523595307179586
+  children [
+    Solid {
+      translation -0.099 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.049999 0.420361 0.051343
+          rotation 0.2505639426416605 -0.2505629426418894 0.9351127859368108 1.63783
+          name "ds_27"
+          type "infra-red"
+        }
+        DEF plane_27 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane2.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane2"
+      translationStep 0.001
+    }
+    Solid {
+      translation 0.201 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513419
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_30"
+          type "infra-red"
+        }
+        DEF plane_30 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane5.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane5"
+      translationStep 0.0001
+    }
+    Solid {
+      translation 0.102 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513418
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_29"
+          type "infra-red"
+        }
+        DEF plane_29 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane4.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane4"
+      translationStep 0.001
+    }
+    Solid {
+      translation 0 1.04005e-08 -0.003
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513421
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_28"
+          type "infra-red"
+        }
+        DEF plane_28 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane3.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane3"
+      translationStep 0.001
+    }
+    Solid {
+      translation -0.199 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513422
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_26"
+          type "infra-red"
+        }
+        DEF plane_26 Shape {
+          appearance Appearance {
+            material Material {
+              shininess 0
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane1.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane1"
+      translationStep 0.001
+    }
+  ]
+  name "dirty_plane(5)"
+  translationStep 0.001
+  controller "my robot controller 2 - 6"
+  supervisor TRUE
+}
+Robot {
+  translation 2.278 -0.396621 0.54585
+  rotation 1 0 0 -0.523595307179586
+  children [
+    Solid {
+      translation -0.099 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.049999 0.420361 0.051343
+          rotation 0.2505639426416605 -0.2505629426418894 0.9351127859368108 1.63783
+          name "ds_32"
+          type "infra-red"
+        }
+        DEF plane_32 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane2.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane2"
+      translationStep 0.001
+    }
+    Solid {
+      translation 0.201 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513419
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_35"
+          type "infra-red"
+        }
+        DEF plane_35 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane5.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane5"
+      translationStep 0.0001
+    }
+    Solid {
+      translation 0.102 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513418
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_34"
+          type "infra-red"
+        }
+        DEF plane_34 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane4.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane4"
+      translationStep 0.001
+    }
+    Solid {
+      translation 0 -6.9336e-09 0.002
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513421
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_33"
+          type "infra-red"
+        }
+        DEF plane_33 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane3.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane3"
+      translationStep 0.001
+    }
+    Solid {
+      translation -0.199 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513422
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_31"
+          type "infra-red"
+        }
+        DEF plane_31 Shape {
+          appearance Appearance {
+            material Material {
+              shininess 0
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane1.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane1"
+      translationStep 0.001
+    }
+  ]
+  name "dirty_plane(6)"
+  translationStep 0.001
+  controller "my robot controller 2 - 7"
+  supervisor TRUE
+}
+Robot {
+  translation -0.84 -0.403482 0.547935
+  rotation 1 0 0 -0.523595307179586
+  children [
+    Solid {
+      translation -0.099 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.049999 0.420361 0.051343
+          rotation 0.2505639426416605 -0.2505629426418894 0.9351127859368108 1.63783
+          name "ds_2"
+          type "infra-red"
+        }
+        DEF plane_2 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane2.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane2"
+      translationStep 0.001
+    }
+    Solid {
+      translation 0.201 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513419
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_5"
+          type "infra-red"
+        }
+        DEF plane_5 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane5.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane5"
+      translationStep 0.0001
+    }
+    Solid {
+      translation 0.102 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513418
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_4"
+          type "infra-red"
+        }
+        DEF plane_4 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane4.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane4"
+      translationStep 0.001
+    }
+    Solid {
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513421
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_3"
+          type "infra-red"
+        }
+        DEF plane_3 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane3.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane3"
+      translationStep 0.001
+    }
+    Solid {
+      translation -0.199 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513422
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_1"
+          type "infra-red"
+        }
+        DEF plane_1 Shape {
+          appearance Appearance {
+            material Material {
+              shininess 0
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane1.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane1"
+      translationStep 0.001
+    }
+  ]
+  name "dirty_plane"
+  translationStep 0.001
+  controller "my robot controller 2 - 1"
+  supervisor TRUE
+}
+Robot {
+  translation -0.32 -0.399584 0.548691
+  rotation 1 0 0 -0.523595307179586
+  children [
+    Solid {
+      translation -0.099 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.049999 0.420361 0.051343
+          rotation 0.2505639426416605 -0.2505629426418894 0.9351127859368108 1.63783
+          name "ds_7"
+          type "infra-red"
+        }
+        DEF plane_7 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane2.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane2"
+      translationStep 0.001
+    }
+    Solid {
+      translation 0.201 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513419
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_10"
+          type "infra-red"
+        }
+        DEF plane_10 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane5.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane5"
+      translationStep 0.0001
+    }
+    Solid {
+      translation 0.102 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513418
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_9"
+          type "infra-red"
+        }
+        DEF plane_9 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane4.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane4"
+      translationStep 0.001
+    }
+    Solid {
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513421
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_8"
+          type "infra-red"
+        }
+        DEF plane_8 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane3.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane3"
+      translationStep 0.001
+    }
+    Solid {
+      translation -0.199 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513422
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_6"
+          type "infra-red"
+        }
+        DEF plane_6 Shape {
+          appearance Appearance {
+            material Material {
+              shininess 0
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane1.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane1"
+      translationStep 0.001
+    }
+  ]
+  name "dirty_plane(1)"
+  translationStep 0.001
+  controller "my robot controller 2 - 2"
+  supervisor TRUE
+}
+Robot {
+  translation 2.8 -0.404114 0.550849
+  rotation 1 0 0 -0.523595307179586
+  children [
+    Solid {
+      translation -0.099 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.049999 0.420361 0.051343
+          rotation 0.2505639426416605 -0.2505629426418894 0.9351127859368108 1.63783
+          name "ds_37"
+          type "infra-red"
+        }
+        DEF plane_37 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane2.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane2"
+      translationStep 0.001
+    }
+    Solid {
+      translation 0.201 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513419
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_40"
+          type "infra-red"
+        }
+        DEF plane_40 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane5.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane5"
+      translationStep 0.0001
+    }
+    Solid {
+      translation 0.102 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513418
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_39"
+          type "infra-red"
+        }
+        DEF plane_39 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane4.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane4"
+      translationStep 0.001
+    }
+    Solid {
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513421
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_38"
+          type "infra-red"
+        }
+        DEF plane_38 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane3.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane3"
+      translationStep 0.001
+    }
+    Solid {
+      translation -0.199 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513422
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_36"
+          type "infra-red"
+        }
+        DEF plane_36 Shape {
+          appearance Appearance {
+            material Material {
+              shininess 0
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane1.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane1"
+      translationStep 0.001
+    }
+  ]
+  name "dirty_plane(7)"
+  translationStep 0.001
+  controller "my robot controller 2 - 8"
+  supervisor TRUE
+}
+Robot {
+  translation 3.32 -0.401716 0.549007
+  rotation 1 0 0 -0.523595307179586
+  children [
+    Solid {
+      translation -0.099 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.049999 0.420361 0.051343
+          rotation 0.2505639426416605 -0.2505629426418894 0.9351127859368108 1.63783
+          name "ds_42"
+          type "infra-red"
+        }
+        DEF plane_42 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane2.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane2"
+      translationStep 0.001
+    }
+    Solid {
+      translation 0.201 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513419
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_45"
+          type "infra-red"
+        }
+        DEF plane_45 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane5.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane5"
+      translationStep 0.0001
+    }
+    Solid {
+      translation 0.102 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513418
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_44"
+          type "infra-red"
+        }
+        DEF plane_44 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane4.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane4"
+      translationStep 0.001
+    }
+    Solid {
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513421
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_43"
+          type "infra-red"
+        }
+        DEF plane_43 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane3.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane3"
+      translationStep 0.001
+    }
+    Solid {
+      translation -0.199 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513422
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_41"
+          type "infra-red"
+        }
+        DEF plane_41 Shape {
+          appearance Appearance {
+            material Material {
+              shininess 0
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane1.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane1"
+      translationStep 0.001
+    }
+  ]
+  name "dirty_plane(8)"
+  translationStep 0.001
+  controller "my robot controller 2 - 9"
+  supervisor TRUE
+}
+Robot {
+  translation 0.2 -0.398284 0.550947
+  rotation 1 0 0 -0.523595307179586
+  children [
+    Solid {
+      translation -0.099 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.049999 0.420361 0.051343
+          rotation 0.2505639426416605 -0.2505629426418894 0.9351127859368108 1.63783
+          name "ds_12"
+          type "infra-red"
+        }
+        DEF plane_12 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane2.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane2"
+      translationStep 0.001
+    }
+    Solid {
+      translation 0.201 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513419
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_15"
+          type "infra-red"
+        }
+        DEF plane_15 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane5.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane5"
+      translationStep 0.0001
+    }
+    Solid {
+      translation 0.102 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513418
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_14"
+          type "infra-red"
+        }
+        DEF plane_14 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane4.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane4"
+      translationStep 0.001
+    }
+    Solid {
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513421
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_13"
+          type "infra-red"
+        }
+        DEF plane_13 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane3.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane3"
+      translationStep 0.001
+    }
+    Solid {
+      translation -0.199 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513422
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_11"
+          type "infra-red"
+        }
+        DEF plane_11 Shape {
+          appearance Appearance {
+            material Material {
+              shininess 0
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane1.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane1"
+      translationStep 0.001
+    }
+  ]
+  name "dirty_plane(2)"
+  translationStep 0.001
+  controller "my robot controller 2 - 3"
+  supervisor TRUE
+}
+Robot {
+  translation 0.719 -0.402083 0.550373
+  rotation 1 0 0 -0.523595307179586
+  children [
+    Solid {
+      translation -0.099 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.049999 0.420361 0.051343
+          rotation 0.2505639426416605 -0.2505629426418894 0.9351127859368108 1.63783
+          name "ds_17"
+          type "infra-red"
+        }
+        DEF plane_17 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane2.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane2"
+      translationStep 0.001
+    }
+    Solid {
+      translation 0.201 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513419
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_20"
+          type "infra-red"
+        }
+        DEF plane_20 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane5.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane5"
+      translationStep 0.0001
+    }
+    Solid {
+      translation 0.102 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513418
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_19"
+          type "infra-red"
+        }
+        DEF plane_19 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane4.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane4"
+      translationStep 0.001
+    }
+    Solid {
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513421
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_18"
+          type "infra-red"
+        }
+        DEF plane_18 Shape {
+          appearance Appearance {
+            material Material {
+              ambientIntensity 0.5
+              emissiveColor 0.333333 0 1
+              shininess 0.9
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane3.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane3"
+      translationStep 0.001
+    }
+    Solid {
+      translation -0.199 0 0
+      rotation 1 0 0 3.46682e-06
+      children [
+        DistanceSensor {
+          translation 0.0499998 0.420361 0.0513422
+          rotation 0.25056405138254884 -0.25056505138275387 0.9351121917611389 1.63784
+          name "ds_16"
+          type "infra-red"
+        }
+        DEF plane_16 Shape {
+          appearance Appearance {
+            material Material {
+              shininess 0
+              transparency 1
+            }
+            texture ImageTexture {
+              url [
+                "C:/Users/Abuoeida osama/Pictures/plane1.png"
+              ]
+            }
+          }
+          geometry Box {
+            size 0.1 0.86 0.001
+          }
+        }
+      ]
+      name "plane16"
+      translationStep 0.001
+    }
+  ]
+  name "dirty_plane(3)"
+  translationStep 0.001
+  controller "my robot controller 2 - 4"
+  supervisor TRUE
+}
+Robot {
+  children [
+    Group {
+      children [
+        Solid {
+          translation 3.57 -0.790042 0.370001
+          rotation -0.7071067811845558 2.3734992655164538e-06 -0.7071067811845558 -3.1415853071795863
+          children [
+            Solid {
+              translation 0 0 0.01
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    roughness 1
+                    metalness 0
+                    normalMap ImageTexture {
+                      url [
+                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/roughcast/roughcast_normal.jpg"
+                      ]
+                    }
+                    textureTransform TextureTransform {
+                      scale 2.4 1
+                    }
+                  }
+                  geometry Box {
+                    size 0.77 0.02 0.02
+                  }
+                }
+              ]
+            }
+          ]
+          name "wall(6)"
+          model "wall"
+        }
+        Solid {
+          translation 2.64 -0.790038 0.370001
+          rotation -0.7071067811845558 2.3734992655164538e-06 -0.7071067811845558 -3.1415853071795863
+          children [
+            Solid {
+              translation 0 0 0.01
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    roughness 1
+                    metalness 0
+                    normalMap ImageTexture {
+                      url [
+                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/roughcast/roughcast_normal.jpg"
+                      ]
+                    }
+                    textureTransform TextureTransform {
+                      scale 2.4 1
+                    }
+                  }
+                  geometry Box {
+                    size 0.77 0.02 0.02
+                  }
+                }
+              ]
+            }
+          ]
+          name "wall(5)"
+          model "wall"
+        }
+        Solid {
+          translation 1.7 -0.790027 0.370001
+          rotation -0.7071067811845558 2.3734992655164538e-06 -0.7071067811845558 -3.1415853071795863
+          children [
+            Solid {
+              translation 0 0 0.01
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    roughness 1
+                    metalness 0
+                    normalMap ImageTexture {
+                      url [
+                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/roughcast/roughcast_normal.jpg"
+                      ]
+                    }
+                    textureTransform TextureTransform {
+                      scale 2.4 1
+                    }
+                  }
+                  geometry Box {
+                    size 0.77 0.02 0.02
+                  }
+                }
+              ]
+            }
+          ]
+          name "wall(4)"
+          model "wall"
+        }
+        Solid {
+          translation 0.77 -0.79002 0.370001
+          rotation -0.7071067811845558 2.3734992655164538e-06 -0.7071067811845558 -3.1415853071795863
+          children [
+            Solid {
+              translation 0 0 0.01
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    roughness 1
+                    metalness 0
+                    normalMap ImageTexture {
+                      url [
+                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/roughcast/roughcast_normal.jpg"
+                      ]
+                    }
+                    textureTransform TextureTransform {
+                      scale 2.4 1
+                    }
+                  }
+                  geometry Box {
+                    size 0.77 0.02 0.02
+                  }
+                }
+              ]
+            }
+          ]
+          name "wall(2)"
+          model "wall"
+        }
+        Solid {
+          translation -1.11 -0.790002 0.370001
+          rotation -0.7071067811845558 2.3734992655164538e-06 -0.7071067811845558 -3.1415853071795863
+          children [
+            Solid {
+              translation 0 0 0.01
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    roughness 1
+                    metalness 0
+                    normalMap ImageTexture {
+                      url [
+                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/roughcast/roughcast_normal.jpg"
+                      ]
+                    }
+                    textureTransform TextureTransform {
+                      scale 2.4 1
+                    }
+                  }
+                  geometry Box {
+                    size 0.77 0.02 0.02
+                  }
+                }
+              ]
+            }
+            Solid {
+              translation 0 0 -0.39
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    roughness 1
+                    metalness 0
+                    normalMap ImageTexture {
+                      url [
+                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/roughcast/roughcast_normal.jpg"
+                      ]
+                    }
+                    textureTransform TextureTransform {
+                      scale 2.4 1
+                    }
+                  }
+                  geometry Box {
+                    size 0.77 0.02 0.02
+                  }
+                }
+              ]
+              name "solid(1)"
+            }
+          ]
+          name "wall(7)"
+          model "wall"
+        }
+        Solid {
+          translation -0.18 -0.790006 0.370001
+          rotation -0.7071067811845558 2.3734992655164538e-06 -0.7071067811845558 -3.1415853071795863
+          children [
+            Solid {
+              translation 0 0 0.01
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    roughness 1
+                    metalness 0
+                    normalMap ImageTexture {
+                      url [
+                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/roughcast/roughcast_normal.jpg"
+                      ]
+                    }
+                    textureTransform TextureTransform {
+                      scale 2.4 1
+                    }
+                  }
+                  geometry Box {
+                    size 0.77 0.02 0.02
+                  }
+                }
+              ]
+            }
+          ]
+          name "wall(1)"
+          model "wall"
+        }
+        Solid {
+          translation 3.57 -0.0300426 0.150001
+          rotation -0.7071067811845558 2.3734992655164538e-06 -0.7071067811845558 -3.1415853071795863
+          children [
+            Solid {
+              translation 0 0 0.01
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    roughness 1
+                    metalness 0
+                    normalMap ImageTexture {
+                      url [
+                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/roughcast/roughcast_normal.jpg"
+                      ]
+                    }
+                    textureTransform TextureTransform {
+                      scale 2.4 1
+                    }
+                  }
+                  geometry Box {
+                    size 0.34 0.02 0.02
+                  }
+                }
+              ]
+            }
+          ]
+          name "wall(11)"
+          model "wall"
+        }
+        Solid {
+          translation 2.64 -0.0300337 0.150001
+          rotation -0.7071067811845558 2.3734992655164538e-06 -0.7071067811845558 -3.1415853071795863
+          children [
+            Solid {
+              translation 0 0 0.01
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    roughness 1
+                    metalness 0
+                    normalMap ImageTexture {
+                      url [
+                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/roughcast/roughcast_normal.jpg"
+                      ]
+                    }
+                    textureTransform TextureTransform {
+                      scale 2.4 1
+                    }
+                  }
+                  geometry Box {
+                    size 0.34 0.02 0.02
+                  }
+                }
+              ]
+            }
+          ]
+          name "wall(12)"
+          model "wall"
+        }
+        Solid {
+          translation 1.7 -0.0300255 0.150001
+          rotation -0.7071067811845558 2.3734992655164538e-06 -0.7071067811845558 -3.1415853071795863
+          children [
+            Solid {
+              translation 0 0 0.01
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    roughness 1
+                    metalness 0
+                    normalMap ImageTexture {
+                      url [
+                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/roughcast/roughcast_normal.jpg"
+                      ]
+                    }
+                    textureTransform TextureTransform {
+                      scale 2.4 1
+                    }
+                  }
+                  geometry Box {
+                    size 0.34 0.02 0.02
+                  }
+                }
+              ]
+            }
+          ]
+          name "wall(10)"
+          model "wall"
+        }
+        Solid {
+          translation 0.75 -0.0300172 0.150001
+          rotation -0.7071067811845558 2.3734992655164538e-06 -0.7071067811845558 -3.1415853071795863
+          children [
+            Solid {
+              translation 0 0 0.01
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    roughness 1
+                    metalness 0
+                    normalMap ImageTexture {
+                      url [
+                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/roughcast/roughcast_normal.jpg"
+                      ]
+                    }
+                    textureTransform TextureTransform {
+                      scale 2.4 1
+                    }
+                  }
+                  geometry Box {
+                    size 0.34 0.02 0.02
+                  }
+                }
+              ]
+            }
+          ]
+          name "wall(9)"
+          model "wall"
+        }
+        Solid {
+          translation -0.18 -0.0300088 0.150001
+          rotation -0.7071067811845558 2.3734992655164538e-06 -0.7071067811845558 -3.1415853071795863
+          children [
+            Solid {
+              translation 0 0 0.01
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    roughness 1
+                    metalness 0
+                    normalMap ImageTexture {
+                      url [
+                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/roughcast/roughcast_normal.jpg"
+                      ]
+                    }
+                    textureTransform TextureTransform {
+                      scale 2.4 1
+                    }
+                  }
+                  geometry Box {
+                    size 0.34 0.02 0.02
+                  }
+                }
+              ]
+            }
+          ]
+          name "wall(8)"
+          model "wall"
+        }
+        Solid {
+          translation -1.11 -0.03 0.150001
+          rotation -0.7071067811845558 2.3734992655164538e-06 -0.7071067811845558 -3.1415853071795863
+          children [
+            Solid {
+              translation 0 0 0.01
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    roughness 1
+                    metalness 0
+                    normalMap ImageTexture {
+                      url [
+                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/roughcast/roughcast_normal.jpg"
+                      ]
+                    }
+                    textureTransform TextureTransform {
+                      scale 2.4 1
+                    }
+                  }
+                  geometry Box {
+                    size 0.34 0.02 0.02
+                  }
+                }
+              ]
+            }
+            Solid {
+              translation 0 0 -0.39
+              children [
+                Shape {
+                  appearance PBRAppearance {
+                    roughness 1
+                    metalness 0
+                    normalMap ImageTexture {
+                      url [
+                        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/textures/roughcast/roughcast_normal.jpg"
+                      ]
+                    }
+                    textureTransform TextureTransform {
+                      scale 2.4 1
+                    }
+                  }
+                  geometry Box {
+                    size 0.34 0.02 0.02
+                  }
+                }
+              ]
+              name "solid(1)"
+            }
+          ]
+          name "wall(3)"
+          model "wall"
+        }
+      ]
+    }
+  ]
+  name "standers"
+}
+Robot {
+  translation -1.2927081754960166 -0.37229076486710766 0.6221674107549088
+  rotation -0.2495078730369448 0.2506515595138401 0.9353713791889615 1.642169694878655
+  children [
+    Receiver {
+      channel 1
+    }
+    Receiver {
+      name "receiver2"
+      channel 2
+    }
+    Receiver {
+      name "receiver3"
+      channel 3
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        position 507.2460799999938
+        anchor -1.46928e-07 0 -0.04
+      }
+      device [
+        RotationalMotor {
+          name "rotational motor 3"
+        }
+      ]
+      endPoint Solid {
+        translation -1.46928e-07 0 -0.04
+        rotation 0.5992868252572116 -0.5307616825961463 0.5992890265646785 4.117495688410448
+        children [
+          Shape {
+            appearance CorrugatedMetal {
+              colorOverride 0.666667 1 0
+            }
+            geometry Cylinder {
+              height 0.85
+              radius 0.03
+            }
+          }
+          Shape {
+            geometry Cylinder {
+              height 0.938
+              radius 0.005
+            }
+          }
+        ]
+        translationStep 0.001
+      }
+    }
+    Solid {
+      translation -0.443 -0.0400004 -0.03
+      rotation 0 0 1 -1.5707953071795862
+      children [
+        HingeJoint {
+          jointParameters HingeJointParameters {
+            position 141.6050481692634
+            axis 0 1 0
+            anchor 4.642952688982405e-13 0.009999999999999051 -0.03000000000000005
+          }
+          device [
+            RotationalMotor {
+              name "rotational motor 2"
+            }
+          ]
+          endPoint Solid {
+            translation -1.6235865756700163e-06 0.010000002034088629 -0.03001204927051812
+            rotation 0.08260508239657133 0.7046905040803079 0.7046897855236 3.3064287407789172
+            children [
+              Shape {
+                appearance TireRubber {
+                }
+                geometry Cylinder {
+                  height 0.01
+                  radius 0.02
+                }
+              }
+            ]
+            boundingObject Shape {
+              geometry Cylinder {
+                height 0.01
+                radius 0.02
+              }
+            }
+            physics Physics {
+            }
+            linearVelocity -7.005410842748085e-08 -4.109583208055361e-09 3.917023887162227e-09
+            angularVelocity 2.0243841065764692e-10 -1.0531908470595052e-07 -1.0752382341011374e-07
+          }
+        }
+        Shape {
+          appearance Plaster {
+          }
+          geometry Box {
+            size 0.02 0.01 0.07
+          }
+        }
+      ]
+      name "solid(1)"
+      boundingObject Shape {
+        appearance Plaster {
+        }
+        geometry Box {
+          size 0.02 0.01 0.07
+        }
+      }
+      physics Physics {
+      }
+    }
+    Solid {
+      translation -0.443 0.0399996 -0.03
+      rotation 0 0 1 -1.5707953071795862
+      children [
+        HingeJoint {
+          jointParameters HingeJointParameters {
+            position 8.043921237369666
+            axis 0 1 0
+            anchor 4.642952688982405e-13 0.009999999999999051 -0.03000000000000005
+          }
+          endPoint Solid {
+            translation 1.2340559241574552e-05 0.009999997309695363 -0.030000668444280607
+            rotation 0.5043712285450469 -0.6105777690282368 -0.6105771464642785 4.075870421225895
+            children [
+              Shape {
+                appearance TireRubber {
+                }
+                geometry Cylinder {
+                  height 0.01
+                  radius 0.02
+                }
+              }
+            ]
+            boundingObject Shape {
+              geometry Cylinder {
+                height 0.01
+                radius 0.02
+              }
+            }
+            physics Physics {
+            }
+            linearVelocity -7.010287090625778e-08 4.680354147060745e-09 -4.247736300830958e-09
+            angularVelocity 1.7687404921391463e-08 -3.382547126873088e-06 1.7848087910128165e-06
+          }
+        }
+        Shape {
+          appearance Plaster {
+          }
+          geometry Box {
+            size 0.02 0.01 0.07
+          }
+        }
+      ]
+      name "solid(2)"
+      boundingObject Shape {
+        appearance Plaster {
+        }
+        geometry Box {
+          size 0.02 0.01 0.07
+        }
+      }
+      physics Physics {
+      }
+    }
+    Solid {
+      translation -0.49 -4.00592e-07 -0.08
+      rotation -0.5773509358560258 -0.577349935856137 0.577349935856137 2.0944
+      children [
+        HingeJoint {
+          jointParameters HingeJointParameters {
+            position 1379.077494412763
+            axis 0 1 0
+            anchor 4.642952688982405e-13 0.009999999999999051 -0.03000000000000005
+          }
+          endPoint Solid {
+            translation 2.666942478792806e-06 0.009999997309695363 -0.030012067461579976
+            rotation 0.0288824197562999 -0.7068121478035143 -0.7068114271475835 3.199341497541898
+            children [
+              Shape {
+                appearance TireRubber {
+                }
+                geometry Cylinder {
+                  height 0.01
+                  radius 0.02
+                }
+              }
+            ]
+            boundingObject Shape {
+              geometry Cylinder {
+                height 0.01
+                radius 0.02
+              }
+            }
+            physics Physics {
+            }
+            linearVelocity -7.293177526337551e-08 2.643496113010596e-10 -1.8163603557592646e-10
+            angularVelocity 2.419941518429864e-10 -1.7581607117531394e-06 -2.9754942955756104e-06
+          }
+        }
+        Shape {
+          appearance Plaster {
+          }
+          geometry Box {
+            size 0.02 0.01 0.07
+          }
+        }
+      ]
+      name "solid(6)"
+      boundingObject Shape {
+        appearance Plaster {
+        }
+        geometry Box {
+          size 0.02 0.01 0.07
+        }
+      }
+      physics Physics {
+      }
+    }
+    Solid {
+      translation 0.457 0.0395 -0.03
+      rotation 0 0 1 1.5708
+      children [
+        HingeJoint {
+          jointParameters HingeJointParameters {
+            position -89.89796821510744
+            axis 0 1 0
+            anchor 4.642952688982405e-13 0.009999999999999051 -0.03000000000000005
+          }
+          endPoint Solid {
+            translation -1.1100421019979658e-05 0.010000002504554906 -0.030006872031510735
+            rotation -0.4385909414575008 -0.635467872055008 -0.6354672058079025 2.314940390312656
+            children [
+              Shape {
+                appearance TireRubber {
+                }
+                geometry Cylinder {
+                  height 0.01
+                  radius 0.02
+                }
+              }
+            ]
+            boundingObject Shape {
+              geometry Cylinder {
+                height 0.01
+                radius 0.02
+              }
+            }
+            physics Physics {
+            }
+            linearVelocity 5.8162279048852646e-08 5.114746106691854e-09 -4.534542607194951e-09
+            angularVelocity -1.1739653774889315e-08 2.131952684485713e-06 -1.3993662829336249e-06
+          }
+        }
+        Shape {
+          appearance Plaster {
+          }
+          geometry Box {
+            size 0.02 0.01 0.07
+          }
+        }
+      ]
+      name "solid(3)"
+      boundingObject Shape {
+        appearance Plaster {
+        }
+        geometry Box {
+          size 0.02 0.01 0.07
+        }
+      }
+      physics Physics {
+      }
+      translationStep 0.001
+    }
+    Solid {
+      translation 0.49 -4.85526e-08 -0.084
+      rotation -0.5773489358550934 0.5773499358549823 -0.5773519358547602 2.094395307179586
+      children [
+        HingeJoint {
+          jointParameters HingeJointParameters {
+            position 0.00907218824547486
+            axis 0 1 0
+            anchor 4.642952688982405e-13 0.009999999999999051 -0.03000000000000005
+          }
+          endPoint Solid {
+            translation 7.397093785102938e-05 0.0110084 -0.009660224358973457
+            rotation -0.999979421277186 0.0044617828341171825 0.004609719740447171 1.5709559844335108
+            children [
+              Shape {
+                appearance TireRubber {
+                }
+                geometry Cylinder {
+                  height 0.01
+                  radius 0.02
+                }
+              }
+            ]
+            boundingObject Shape {
+              geometry Cylinder {
+                height 0.01
+                radius 0.02
+              }
+            }
+            physics Physics {
+            }
+            linearVelocity 6.502453462930516e-05 3.8516006695283005e-08 -2.1260857027021785e-08
+            angularVelocity 4.1585763264873635e-08 -0.0015971137950484744 -0.00276590328052818
+          }
+        }
+        Shape {
+          appearance Plaster {
+          }
+          geometry Box {
+            size 0.02 0.01 0.05
+          }
+        }
+      ]
+      name "solid(5)"
+      boundingObject Shape {
+        appearance Plaster {
+        }
+        geometry Box {
+          size 0.02 0.01 0.05
+        }
+      }
+      physics Physics {
+      }
+    }
+    Solid {
+      translation 0.457 -0.0399995 -0.03
+      rotation 0 0 1 1.5708
+      children [
+        HingeJoint {
+          jointParameters HingeJointParameters {
+            position -142.80383073646433
+            axis 0 1 0
+            anchor 4.642952688982405e-13 0.009999999999999051 -0.03000000000000005
+          }
+          device [
+            RotationalMotor {
+              name "rotational motor 1"
+            }
+          ]
+          endPoint Solid {
+            translation 1.2831480344994115e-05 0.009999997813086192 -0.0299992162994111
+            rotation 0.5240413428453035 -0.602238086458655 -0.6022374599836087 4.1069838891109125
+            children [
+              Shape {
+                appearance TireRubber {
+                }
+                geometry Cylinder {
+                  height 0.01
+                  radius 0.02
+                }
+              }
+            ]
+            boundingObject Shape {
+              geometry Cylinder {
+                height 0.01
+                radius 0.02
+              }
+            }
+            physics Physics {
+            }
+            linearVelocity 5.861009228947862e-08 -3.580666698077661e-09 3.6409545057028753e-09
+            angularVelocity 1.7713532252745244e-10 -1.0061580361285452e-07 -1.1023959840885462e-07
+          }
+        }
+        Shape {
+          appearance Plaster {
+          }
+          geometry Box {
+            size 0.02 0.01 0.07
+          }
+        }
+      ]
+      name "solid(4)"
+      boundingObject Shape {
+        appearance Plaster {
+        }
+        geometry Box {
+          size 0.02 0.01 0.07
+        }
+      }
+      physics Physics {
+      }
+      translationStep 0.001
+    }
+    Solid {
+      children [
+        Solid {
+          translation 0.442 1.56608e-06 0
+          rotation 0 0 1 1.5708
+          children [
+            Shape {
+              appearance Plaster {
+              }
+              geometry Box {
+                size 0.1 0.02 0.01
+              }
+            }
+          ]
+          name "solid(3)"
+          translationStep 0.001
+        }
+        Solid {
+          translation 0.47 1.54372e-06 -0.04
+          rotation -0.7071067811839394 -2.7160391595145105e-06 -0.7071067811839394 3.14159
+          children [
+            Shape {
+              appearance Plaster {
+              }
+              geometry Box {
+                size 0.09 0.02 0.01
+              }
+            }
+          ]
+          name "solid(4)"
+        }
+        Solid {
+          translation -0.47 -3.81283e-06 -0.0349
+          rotation -0.7071067811839394 -2.7160391595145105e-06 -0.7071067811839394 3.14159
+          children [
+            Shape {
+              appearance Plaster {
+              }
+              geometry Box {
+                size 0.08 0.02 0.01
+              }
+            }
+          ]
+          name "solid(5)"
+        }
+        Solid {
+          translation -0.428 -1.58544e-06 0
+          rotation 0 0 1 1.5708
+          children [
+            Shape {
+              appearance Plaster {
+              }
+              geometry Box {
+                size 0.1 0.02 0.01
+              }
+            }
+          ]
+          name "solid(2)"
+          boundingObject Box {
+            size 0.1 0.02 0.01
+          }
+        }
+        Solid {
+          children [
+            Shape {
+              appearance Plaster {
+              }
+              geometry Box {
+                size 0.93 0.02 0.01
+              }
+            }
+          ]
+          name "solid(1)"
+        }
+      ]
+      name "body"
+    }
+  ]
+  name "cleaning robot"
+  physics Physics {
+  }
+  translationStep 0.001
+  rotationStep 0.001
+  controller "my robot controller"
+  supervisor TRUE
+  linearVelocity -9.133143240765602e-09 5.212977111707712e-10 -3.136787751356206e-10
+  angularVelocity 1.9017160438600264e-10 -1.0294681593411045e-07 -1.0889358727193428e-07
+}
+Robot {
+  translation 1.23 3.96 1.54
+  children [
+    Emitter {
+      channel 1
+    }
+    Emitter {
+      name "emitter2"
+      channel 2
+    }
+    Emitter {
+      name "emitter3"
+      channel 3
+    }
+    DistanceSensor {
+      translation -2.64997 -4.70963 -0.69866
+      rotation -0.7739953982478247 0.3364671731241815 -0.5363962759947289 -5.307179586466759e-06
+      name "limit_switch_1"
+      type "sonar"
+      numberOfRays 5
+    }
+    DistanceSensor {
+      translation 2.60003 -4.70963 -0.69866
+      rotation -8.92845999997761e-07 -2.053869999994849e-06 0.9999999999974922 -3.1415853071795863
+      name "limit_switch_2"
+      radarCrossSection 1
+      type "sonar"
+      numberOfRays 4
+    }
+    Camera {
+      translation 2.77743e-08 -0.00564938 1.54513
+      rotation 0.25056206820525934 0.25056306820553154 -0.9351132545462786 1.63783
+      fieldOfView 1.05
+      width 1080
+      height 720
+    }
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.784314 0.784314 0.784314
+        roughness 1
+      }
+      geometry Cylinder {
+        height 3.1
+        radius 0.02
+      }
+    }
+  ]
+  name "solid"
+  controller "my robot controller (camera)"
+}
